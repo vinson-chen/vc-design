@@ -1,0 +1,7 @@
+/**
+ * 全量使用 iconfont 项目（5131978）样式表，保证 VcIcon 各类名（含 add）均有 :before codepoint，
+ * 避免在仓库内对单个业务图标重复维护映射。
+ *
+ * Font class 与 @font-face 与线上一致：font_5131978_bettnhcpx7b（t=1775728895027）。
+ */
+@import url('https://at.alicdn.com/t/c/font_5131978_46wonlm3lvo.css');
